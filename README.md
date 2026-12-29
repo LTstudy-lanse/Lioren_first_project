@@ -33,6 +33,14 @@ Lioren_first_project/
 4. 推送分支：`git push origin feature/你的功能`
 5. 发起 Pull Request
 
+## 我的学习计划
+
+- [x] 注册 GitHub 账号并完成 Git 配置
+- [x] 创建第一个仓库并完成首次推送
+- [x] 体验「新建分支 → 修改文件 → 提交 PR」流程
+- [ ] 学习 GitHub Actions 自动构建
+- [ ] 用 GitHub Pages 发布个人主页
+
 ## 许可证
 
 本项目基于 [MIT License](LICENSE) 开源。
