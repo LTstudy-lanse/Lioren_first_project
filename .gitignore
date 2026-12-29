@@ -1,0 +1,47 @@
+# ---------- 操作系统 ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------- 编辑器 / IDE ----------
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+
+# ---------- 环境变量与密钥 ----------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ---------- 日志与临时文件 ----------
+*.log
+logs/
+tmp/
+temp/
+
+# ---------- 依赖与构建产物（按项目类型启用） ----------
+# Node.js
+# node_modules/
+# dist/
+# build/
+# .cache/
+
+# Python
+# __pycache__/
+# *.py[cod]
+# .venv/
+# venv/
+# .pytest_cache/
+
+# Java / Maven / Gradle
+# target/
+# *.class
+# .gradle/
+# build/
